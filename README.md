@@ -1,5 +1,7 @@
 # KOReader user patches
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Small [user patches](https://koreader.rocks/user_guide/#L2-userpatches) for KOReader. No need to rebuild KOReader.
 
 ## Patches
@@ -22,3 +24,13 @@ Copy the `.lua` files into the `patches` folder of your KOReader data directory,
 You can switch individual patches on or off in **Tools → More tools → Patch management**.
 
 Note: user patches are disabled in the F-Droid build of KOReader.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
